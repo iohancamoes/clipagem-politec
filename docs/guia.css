@@ -240,22 +240,43 @@ kbd {
   margin: 0 auto;
 }
 
-/* ------------------------------------------------------------------- print */
-@media print {
-  @page { size: A4; margin: 14mm; }
-  body { background: #fff; font-size: 11pt; }
-  .topo { display: none; }
-  main { max-width: none; padding: 0; }
-  .passo { grid-template-columns: 1fr 70mm; gap: 8mm; }
-  .passo.sem-print { grid-template-columns: 1fr; }
-  .final { display: none; }
-  .rodape { display: none; }
-  .aviso { background: #fff6cd !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .print { box-shadow: none; }
-  h1 { font-size: 30pt; }
-}
-
 @media (max-width: 760px) {
   .passo { grid-template-columns: 1fr; gap: 18px; }
   .passo .print { max-width: 420px; }
+}
+
+/* ------------------------------------------------------------------- print */
+@media print {
+  @page { size: A4; margin: 13mm; }
+  body { background: #fff; font-size: 9.5pt; line-height: 1.4; }
+  .topo { display: none; }
+  main { max-width: none; padding: 0; }
+
+  h1 { font-size: 21pt; margin-bottom: 5pt; line-height: 1.05; }
+  .lead { font-size: 9.6pt; margin-bottom: 9pt; max-width: 100%; }
+  .aviso { margin-bottom: 10pt; padding: 7pt 9pt; font-size: 8.8pt; }
+
+  .passo {
+    grid-template-columns: 1fr 58mm;
+    gap: 6mm;
+    padding: 7pt 0;
+    page-break-inside: avoid;
+  }
+  .passo.sem-print { grid-template-columns: 1fr; }
+  .passo .num { font-size: 13pt; margin-bottom: 1pt; }
+  .passo h2 { font-size: 13.5pt; margin-bottom: 3pt; }
+  .passo p { font-size: 9pt; margin-bottom: 3pt; max-width: 100%; }
+  .dica { font-size: 8pt; padding: 3pt 6pt; margin-top: 2pt; }
+
+  .print { padding: 4px; box-shadow: none; }
+  .print img { max-height: 52mm; width: auto; max-width: 100%; }
+  .print figcaption { font-size: 7.2pt; padding: 4px 1px 1px; }
+
+  .explicacao { margin-top: 10pt; padding: 10pt 12pt; page-break-inside: avoid; }
+  .explicacao h2 { font-size: 12.5pt; margin-bottom: 4pt; }
+  .explicacao p { font-size: 8.8pt; margin-bottom: 4pt; }
+
+  .final { display: none; }
+  .rodape { display: none; }
+  .aviso { background: #fff6cd !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
