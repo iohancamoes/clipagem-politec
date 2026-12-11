@@ -1,15 +1,17 @@
-﻿# Clipagem POLITEC — distribuição
+﻿# Clipagem POLITEC
 
-Aplicativo Windows que recorta do Diário Oficial de Mato Grosso as matérias que
-citam **POLITEC**, com as menções destacadas em amarelo.
+Aplicativo Windows que encontra as matérias que citam **POLITEC** no Diário
+Oficial de Mato Grosso e entrega o recorte pronto, com as menções destacadas.
+
+## Página do produto
+
+**https://iohancamoes.github.io/clipagem-politec/**
 
 ## Download
 
-Baixe o instalador na aba **Releases** deste repositório:
-
-- `ClipagemPOLITEC-Setup-1.0.0.exe` (Windows 10/11, 64 bits)
-- `Clipagem-POLITEC-resumo.pdf` (uma página explicando a proposta)
-- `SHA256.txt` (para conferir a integridade)
+- [Instalador (Windows 10/11, 64 bits)](https://github.com/iohancamoes/clipagem-politec/releases/latest/download/ClipagemPOLITEC-Setup-1.0.0.exe)
+- [Resumo em uma página (PDF)](https://github.com/iohancamoes/clipagem-politec/releases/latest/download/Clipagem-POLITEC-resumo.pdf)
+- [Hash SHA-256](https://github.com/iohancamoes/clipagem-politec/releases/latest/download/SHA256.txt)
 
 ## Instalação
 
@@ -18,10 +20,15 @@ Baixe o instalador na aba **Releases** deste repositório:
 3. Escolha a data e clique em **Buscar neste dia**.
 
 Os dados ficam em `C:\ProgramData\ClipagemPOLITEC`, compartilhados entre os
-usuários do mesmo computador. Nada é enviado para a nuvem.
+usuários do computador. Nada é enviado para a nuvem.
 
 ## Aviso
 
 O executável não é assinado digitalmente. Na primeira execução o Windows pode
 mostrar "O Windows protegeu o seu PC" → **Mais informações** → **Executar assim
 mesmo**.
+
+---
+
+Este repositório guarda apenas o binário e o material da proposta. O código-fonte
+não é distribuído aqui.
